@@ -1,3 +1,4 @@
+#zerotier
 set -g ZT_NET [your-zerotier-netid]
 
 function cst # or-just-type-something
