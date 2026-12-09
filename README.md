@@ -2,7 +2,8 @@
 only support fish shell sorry
 # in config.fish add:
 
-set -g ZT_NET [your-zero-tier-net-id]
+
+"set -g ZT_NET [your-zero-tier-net-id]
 
 function [js-type-sth]
     if systemctl is-active --quiet zerotier-one
@@ -38,6 +39,6 @@ function [js-type-sth]
 
     echo "closing..."
     sudo systemctl stop zerotier-one
-end
+end"
 
 # kkkk
