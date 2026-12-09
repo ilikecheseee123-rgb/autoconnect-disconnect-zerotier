@@ -1,7 +1,7 @@
 #zerotier
 set -g ZT_NET [your-zerotier-netid]
 
-function cst # or-just-type-something
+function cst # or just type something
     if systemctl is-active --quiet zerotier-one
         if string match -q "*$ZT_NET*" (sudo zerotier-cli listnetworks 2>/dev/null)
             echo "zerotier connected"
@@ -25,7 +25,7 @@ function cst # or-just-type-something
     return 1
 end
 
-function dist # or-just-type-something
+function dist # or just type something
     if not systemctl is-active --quiet zerotier-one
         echo "zerotier disconected"
         return 0
